@@ -1,16 +1,92 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Zoya727/Zoya727** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ✨ 𝐙𝐎𝐘𝐀 𝐀𝐆𝐑𝐀𝐖𝐀𝐋 ✨
 
-Here are some ideas to get you started:
+### 💡 *Turning Curiosity into Creativity*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`CODE` ◆ `DESIGN` ◆ `INNOVATE`
+
+🎓 B.Tech CSE (AI) · ITM, Mumbai  
+🚀 Founder, Rakshak AI  
+🌱 Beginner developer · Learning in public
+
+◈ ━━━━━━━━━━━━━━━━━━━━━━ ◈
+
+</div>
+
+## 👋 About Me
+
+> 💬 *I'm a curious engineering student who loves exploring technology, experimenting with ideas, and building things that can make a difference.*
+>
+> 🌱 *I'm not trying to look like an expert. I'm trying to keep building and keep getting better.*
+
+<div align="center">◈ ━━━━━━━━━━━━━━━━━━━━━━ ◈</div>
+
+## 🔭 What I'm Exploring
+
+| 🤖 AI & ML | 🌐 Web Dev | 🎨 UI / UX | 🔬 Research |
+|:---:|:---:|:---:|:---:|
+| Prompt engineering, small AI tools | HTML, CSS, JavaScript | Simple, beautiful interfaces | Startup ideas, asking "why?" |
+
+<div align="center">◈ ━━━━━━━━━━━━━━━━━━━━━━ ◈</div>
+
+## 🧰 Tech Stack
+
+```text
+Python        ▰▰▰▰▱▱▱▱▱▱  learning
+HTML / CSS    ▰▰▰▰▰▰▱▱▱▱  comfortable
+JavaScript    ▰▰▰▱▱▱▱▱▱▱  basics
+TypeScript    ▰▰▱▱▱▱▱▱▱▱  just started
+NumPy         ▰▰▱▱▱▱▱▱▱▱  just started
+Prompting     ▰▰▰▰▱▱▱▱▱▱  learning
+Arduino / IoT ▰▰▰▱▱▱▱▱▱▱  learning
+```
+
+🛠️ **Tools:** `Git` · `GitHub` · `VS Code` · `Jupyter` · `Tinkercad`
+
+<div align="center">◈ ━━━━━━━━━━━━━━━━━━━━━━ ◈</div>
+
+## 🚀 My Projects
+
+```text
+📂 zoya's-workshop
+ ├── 🧾 AI Meeting Documentation Assistant  🟢 Active
+ │    └─ turns meetings into structured notes · TypeScript
+ ├── 🌐 web-miniproject                     🟡 Learning
+ │    └─ layout and styling practice · HTML
+ ├── 📄 assignmenttwo                       ✅ Done
+ │    └─ web development coursework · HTML
+ ├── 📄 assignment-one                      ✅ Done
+ │    └─ my first web assignment · HTML
+ └── 🛡️ Rakshak AI                          🔨 Building
+      └─ add a one-line description here
+```
+
+<div align="center">◈ ━━━━━━━━━━━━━━━━━━━━━━ ◈</div>
+
+## 🎯 Current Goals
+
+- [x] 🌱 Start building in public
+- [ ] 📘 Learn Python, NumPy and machine learning basics
+- [ ] 🤝 Collaborate on a project with other students
+- [ ] 🔬 Read one AI paper properly, then write about it
+- [ ] 💼 Build 3 to 4 solid projects for internship prep
+- [ ] 🌟 Stay consistent with small commits
+
+<div align="center">◈ ━━━━━━━━━━━━━━━━━━━━━━ ◈</div>
+
+## 💬 Let's Connect
+
+<div align="center">
+
+*I'd love to talk about AI, startups, design, or anything you're building.*
+
+| 🔗 LinkedIn | 🐙 GitHub | ✉️ Email |
+|:---:|:---:|:---:|
+| Zoya Agrawal | Zoya727 | zoyaagrawal79@gmail.com |
+
+◈ ━━━━━━━━━━━━━━━━━━━━━━ ◈
+
+*"Turning Curiosity into Creativity"*
+
+</div>
