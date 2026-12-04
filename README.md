@@ -24,22 +24,24 @@
 
 ## 🔭 What I'm Exploring
 
-| 🤖 AI & ML | 🌐 Web Dev | 🎨 UI / UX | 🔬 Research |
+| 🤖 AI & ML | 🌐 Web Dev | 💻 Programming | 🔬 Research |
 |:---:|:---:|:---:|:---:|
-| Prompt engineering, small AI tools | HTML, CSS, JavaScript | Simple, beautiful interfaces | Startup ideas, asking "why?" |
+| Prompt engineering, small AI tools | HTML, CSS, JavaScript | C, C++ and Python | Startup ideas, asking "why?" |
 
 <div align="center">◈ ━━━━━━━━━━━━━━━━━━━━━━ ◈</div>
 
 ## 🧰 Tech Stack
 
 ```text
-Python        ▰▰▰▰▱▱▱▱▱▱  learning
+C             ▰▰▰▰▰▰▱▱▱▱  comfortable
+C++           ▰▰▰▰▰▰▱▱▱▱  comfortable
 HTML / CSS    ▰▰▰▰▰▰▱▱▱▱  comfortable
+Python        ▰▰▰▰▱▱▱▱▱▱  learning
+Prompting     ▰▰▰▰▱▱▱▱▱▱  learning
 JavaScript    ▰▰▰▱▱▱▱▱▱▱  basics
+Arduino / IoT ▰▰▰▱▱▱▱▱▱▱  learning
 TypeScript    ▰▰▱▱▱▱▱▱▱▱  just started
 NumPy         ▰▰▱▱▱▱▱▱▱▱  just started
-Prompting     ▰▰▰▰▱▱▱▱▱▱  learning
-Arduino / IoT ▰▰▰▱▱▱▱▱▱▱  learning
 ```
 
 🛠️ **Tools:** `Git` · `GitHub` · `VS Code` · `Jupyter` · `Tinkercad`
